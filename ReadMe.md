@@ -14,11 +14,33 @@
 
 ## 👨‍💻 About Me
 
-- 🎓 B.Tech student in Computer Science Engineering.
-- 🌱 Currently learning **HTML, CSS, and JavaScript**.
-- 💻 Practicing **Data Structures and Algorithms in C**.
-- 🚀 Exploring web development, open source, and emerging technologies.
-- 🔭 Interested in building practical projects and improving my development skills.
+<div align="center">
+
+```js
+class SumanMahapatra {
+  constructor() {
+    this.degree = "B.Tech in Computer Science & Engineering";
+    this.basedIn = "India 🇮🇳";
+    this.currently = [
+      "Building Full-Stack Web Applications",
+      "Practicing DSA in C",
+      "Contributing to Open Source"
+    ];
+    this.interests = [
+      "Web Development",
+      "System Design",
+      "Emerging Tech"
+    ];
+    this.goal = "Turn ideas into clean, practical software";
+  }
+
+  dailyLoop() {
+    return ["Code 💻", "Debug 🛠️", "Ship 🚀", "Repeat 🔁"];
+  }
+}
+```
+
+</div>
 
 ## 🛠️ Tech Stack
 
