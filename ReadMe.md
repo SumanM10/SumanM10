@@ -8,9 +8,9 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=500&lines=Learning+Web+Development;Exploring+Open+Source;Building+Practical+Projects;Learning+Something+New+Every+Day" alt="Typing SVG" />
 </p>
 
-<img src="https://user-images.githubusercontent.com/74038190/212284158-e840e285-664b-44d7-b79b-e264b5e54825.gif" width="100%" height="65" align="middle" alt="Pac-Man animation">
-
 </div>
+
+<img src="https://user-images.githubusercontent.com/74038190/212284158-e840e285-664b-44d7-b79b-e264b5e54825.gif" width="100%" height="65" align="middle" alt="Pac-Man animation">
 
 ## 👨‍💻 About Me
 
@@ -19,8 +19,6 @@
 - 💻 Practicing **Data Structures and Algorithms in C**.
 - 🚀 Exploring web development, open source, and emerging technologies.
 - 🔭 Interested in building practical projects and improving my development skills.
-
-<img src="https://user-images.githubusercontent.com/74038190/212284158-e840e285-664b-44d7-b79b-e264b5e54825.gif" width="100%" height="65" align="middle" alt="Pac-Man animation">
 
 ## 🛠️ Tech Stack
 
@@ -38,6 +36,14 @@
 
 <img src="https://user-images.githubusercontent.com/74038190/212284158-e840e285-664b-44d7-b79b-e264b5e54825.gif" width="100%" height="65" align="middle" alt="Pac-Man animation">
 
+## 🏆 GitHub Trophies
+
+<div align="center">
+
+<img src="https://github-profile-trophy.vercel.app/?username=SumanM10&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4" />
+
+</div>
+
 ## 📊 GitHub Overview
 
 <div align="center">
@@ -52,8 +58,6 @@
 
 </div>
 
-<img src="https://user-images.githubusercontent.com/74038190/212284158-e840e285-664b-44d7-b79b-e264b5e54825.gif" width="100%" height="65" align="middle" alt="Pac-Man animation">
-
 ## 💭 Developer Quote
 
 <div align="center">
@@ -61,8 +65,6 @@
 <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" />
 
 </div>
-
-<img src="https://user-images.githubusercontent.com/74038190/212284158-e840e285-664b-44d7-b79b-e264b5e54825.gif" width="100%" height="65" align="middle" alt="Pac-Man animation">
 
 ## 🤝 Connect With Me
 
@@ -80,6 +82,14 @@
 
 <br><br>
 
-<img src="https://komarev.com/ghpvc/?username=SumanM10&label=Profile%20Views&color=8B5CF6&style=flat" alt="Profile views" />
+<img src="https://komarev.com/ghpvc/?username=SumanM10&label=Profile%20Views&color=8B5CF6&style=flat" />
+
+</div>
+
+## 🐍 Contribution Snake
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/SumanM10/SumanM10/output/github-contribution-grid-snake-dark.svg" alt="GitHub contribution snake" />
 
 </div>
