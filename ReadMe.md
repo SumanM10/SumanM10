@@ -62,7 +62,7 @@ class SumanMahapatra {
 
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=SumanM10&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4" alt="GitHub Trophies" />
+<img src="https://github-trophies.vercel.app/?username=SumanM10&theme=monokai&no-frame=true&no-bg=false&margin-w=4" alt="GitHub Trophies" />
 
 </div>
 
@@ -70,12 +70,13 @@ class SumanMahapatra {
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=SumanM10&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=A78BFA&text_color=C9D1D9" alt="GitHub Stats" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SumanM10&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA&text_color=C9D1D9" alt="Top Languages" />
+| 📈 Overall Stats | 🍩 Top Languages |
+| :---: | :---: |
+| <img height="180" src="https://github-readme-stats.vercel.app/api?username=SumanM10&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=A78BFA&text_color=C9D1D9" alt="GitHub Stats" /> | <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SumanM10&layout=donut&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA&text_color=C9D1D9" alt="Top Languages" /> |
 
 <br>
 
-<img src="https://streak-stats.demolab.com/?user=SumanM10&theme=tokyonight&hide_border=true&background=0D1117&ring=A78BFA&fire=A78BFA&currStreakLabel=A78BFA" alt="GitHub Streak Stats" />
+<img src="https://streak-stats.demolab.com/?user=SumanM10&theme=tokyonight&hide_border=true&background=0D1117&ring=A78BFA&fire=A78BFA&currStreakLabel=A78BFA" alt="GitHub Streak" />
 
 </div>
 
