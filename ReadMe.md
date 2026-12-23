@@ -5,12 +5,26 @@
 ### B.Tech Computer Science Engineering Student
 
 <p>
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=500&lines=Learning+Web+Development;Exploring+Open+Source;Building+Practical+Projects;Learning+Something+New+Every+Day" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=600&lines=Full-Stack+Web+Dev+%E2%80%A2+React+%26+Node.js;DSA+%26+Problem+Solving+in+C;Exploring+Open+Source;Building+Practical+Projects" alt="Typing SVG" />
+</p>
+
+<p>
+  <a href="https://linkedin.com/in/suman-mahapatra-132656393">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:connectsuman10@gmail.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+  <a href="https://instagram.com/sumvn.irl">
+    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
+  </a>
+</p>
+
+<p>
+  <img src="https://user-images.githubusercontent.com/74038190/212284158-e840e285-664b-44d7-b79b-e264b5e54825.gif" height="45" alt="Pac-Man animation" />
 </p>
 
 </div>
-
-<img src="https://user-images.githubusercontent.com/74038190/212284158-e840e285-664b-44d7-b79b-e264b5e54825.gif" width="100%" align="middle" alt="Pac-Man animation">
 
 ## 👨‍💻 About Me
 
@@ -56,7 +70,9 @@ class SumanMahapatra {
 
 </div>
 
-<img src="https://user-images.githubusercontent.com/74038190/212284158-e840e285-664b-44d7-b79b-e264b5e54825.gif" width="100%" align="middle" alt="Pac-Man animation">
+<div align="center">
+  <img src="https://user-images.githubusercontent.com/74038190/212284158-e840e285-664b-44d7-b79b-e264b5e54825.gif" height="45" alt="Pac-Man animation" />
+</div>
 
 ## 🏆 GitHub Trophies
 
