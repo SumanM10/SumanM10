@@ -10,7 +10,7 @@
 
 </div>
 
-<img src="https://user-images.githubusercontent.com/74038190/212284158-e840e285-664b-44d7-b79b-e264b5e54825.gif" width="100%" height="65" align="middle" alt="Pac-Man animation">
+<img src="https://user-images.githubusercontent.com/74038190/212284158-e840e285-664b-44d7-b79b-e264b5e54825.gif" width="100%" align="middle" alt="Pac-Man animation">
 
 ## 👨‍💻 About Me
 
@@ -24,23 +24,23 @@
 
 <div align="center">
 
-### Languages
+| 💻 Core Languages | 🎨 Frontend & UI |
+| :---: | :---: |
+| <img src="https://skillicons.dev/icons?i=c,cpp,java,python,js&theme=dark" alt="Core Languages" /> | <img src="https://skillicons.dev/icons?i=html,css,react,bootstrap,jquery&theme=dark" alt="Frontend & UI" /> |
 
-<img src="https://skillicons.dev/icons?i=c,cpp,java,python,html,css,js" />
-
-### Tools & Technologies
-
-<img src="https://skillicons.dev/icons?i=git,github,vercel,gcp,django,nodejs,mysql" />
+| ⚙️ Backend & Databases | ☁️ Cloud, Design & Tools |
+| :---: | :---: |
+| <img src="https://skillicons.dev/icons?i=nodejs,express,django,mysql,postgres&theme=dark" alt="Backend & Databases" /> | <img src="https://skillicons.dev/icons?i=git,github,vercel,gcp,figma&theme=dark" alt="Cloud, Design & Tools" /> |
 
 </div>
 
-<img src="https://user-images.githubusercontent.com/74038190/212284158-e840e285-664b-44d7-b79b-e264b5e54825.gif" width="100%" height="65" align="middle" alt="Pac-Man animation">
+<img src="https://user-images.githubusercontent.com/74038190/212284158-e840e285-664b-44d7-b79b-e264b5e54825.gif" width="100%" align="middle" alt="Pac-Man animation">
 
 ## 🏆 GitHub Trophies
 
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=SumanM10&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4" />
+<img src="https://github-profile-trophy.vercel.app/?username=SumanM10&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4" alt="GitHub Trophies" />
 
 </div>
 
@@ -48,13 +48,12 @@
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=SumanM10&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=A78BFA&text_color=C9D1D9" />
-
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SumanM10&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA&text_color=C9D1D9" />
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=SumanM10&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=A78BFA&text_color=C9D1D9" alt="GitHub Stats" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SumanM10&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA&text_color=C9D1D9" alt="Top Languages" />
 
 <br>
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=SumanM10&theme=tokyonight&hide_border=true&background=0D1117&ring=A78BFA&fire=A78BFA&currStreakLabel=A78BFA" />
+<img src="https://streak-stats.demolab.com/?user=SumanM10&theme=tokyonight&hide_border=true&background=0D1117&ring=A78BFA&fire=A78BFA&currStreakLabel=A78BFA" alt="GitHub Streak Stats" />
 
 </div>
 
@@ -62,7 +61,7 @@
 
 <div align="center">
 
-<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" />
+<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Developer Quote" />
 
 </div>
 
@@ -71,18 +70,18 @@
 <div align="center">
 
 <a href="https://instagram.com/sumvn.irl">
-  <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
+  <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
 </a>
 <a href="https://linkedin.com/in/suman-mahapatra-132656393">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
 </a>
 <a href="mailto:connectsuman10@gmail.com">
-  <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+  <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
 </a>
 
 <br><br>
 
-<img src="https://komarev.com/ghpvc/?username=SumanM10&label=Profile%20Views&color=8B5CF6&style=flat" />
+<img src="https://komarev.com/ghpvc/?username=SumanM10&label=Profile%20Views&color=8B5CF6&style=flat" alt="Profile Views" />
 
 </div>
 
