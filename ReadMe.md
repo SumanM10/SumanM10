@@ -1,6 +1,12 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1D4ED8,100:38BDF8&height=200&section=header&text=Suman%20Mahapatra&fontSize=50&fontColor=FFFFFF&fontAlignY=38&animation=fadeIn" width="100%" alt="Suman Mahapatra Header Wave" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=700&size=44&duration=100&pause=1000&color=FFFFFF&center=true&vCenter=true&repeat=false&width=750&height=65&lines=Hi%2C+I'm+Suman+Mahapatra+%F0%9F%91%8B">
+  <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=700&size=44&duration=100&pause=1000&color=1F2328&center=true&vCenter=true&repeat=false&width=750&height=65&lines=Hi%2C+I'm+Suman+Mahapatra+%F0%9F%91%8B">
+  <img alt="Hi, I'm Suman Mahapatra" src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=700&size=44&duration=100&pause=1000&color=A78BFA&center=true&vCenter=true&repeat=false&width=750&height=65&lines=Hi%2C+I'm+Suman+Mahapatra+%F0%9F%91%8B">
+</picture>
+
+<br>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Outfit&weight=500&size=21&duration=100&pause=1000&color=C9D1D9&center=true&vCenter=true&repeat=false&width=650&height=35&lines=B.Tech+Computer+Science+Engineering+Student">
@@ -9,7 +15,7 @@
 </picture>
 
 <p>
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Learning+Web+Development;Exploring+Open+Source;Building+Practical+Projects;Learning+Something+New+Every+Day" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=600&lines=Learning+Web+Development;Exploring+Open+Source;Building+Practical+Projects;Learning+Something+New+Every+Day" alt="Typing SVG" />
 </p>
 
 </div>
@@ -74,4 +80,40 @@ class SumanMahapatra {
 
 | 📈 Overall Stats | 🍩 Top Languages |
 | :---: | :---: |
-| <img height="180" src="
+| <img height="180" src="https://github-readme-stats.vercel.app/api?username=SumanM10&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=A78BFA&text_color=C9D1D9" alt="GitHub Stats" /> | <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SumanM10&layout=donut&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA&text_color=C9D1D9" alt="Top Languages" /> |
+
+<br>
+
+<img src="https://streak-stats.demolab.com/?user=SumanM10&theme=tokyonight&hide_border=true&background=0D1117&ring=A78BFA&fire=A78BFA&currStreakLabel=A78BFA" alt="GitHub Streak" />
+
+</div>
+
+## 💭 Developer Quote
+
+<div align="center">
+
+<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Developer Quote" />
+
+</div>
+
+## 🤝 Connect With Me
+
+<div align="center">
+
+| 📸 Instagram | 💼 LinkedIn | 📧 Email |
+| :---: | :---: | :---: |
+| <a href="https://www.instagram.com/not.sumxn/?hl=en"><img src="https://skillicons.dev/icons?i=instagram" width="44" alt="Instagram" /></a><br>**@not.sumxn**<br><sub>Let's chat</sub> | <a href="https://www.linkedin.com/in/suman-mahapatra-132656393/"><img src="https://skillicons.dev/icons?i=linkedin" width="44" alt="LinkedIn" /></a><br>**Suman Mahapatra**<br><sub>Connect / Network</sub> | <a href="mailto:connectsuman10@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" width="44" alt="Email" /></a><br>**connectsuman10@gmail.com**<br><sub>Drop a mail</sub> |
+
+<br>
+
+<img src="https://komarev.com/ghpvc/?username=SumanM10&label=Profile%20Views&color=8B5CF6&style=flat-square" alt="Profile Views" />
+
+</div>
+
+## 🐍 Contribution Snake
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/SumanM10/SumanM10/output/github-contribution-grid-snake-dark.svg" alt="GitHub contribution snake" />
+
+</div>
