@@ -102,19 +102,13 @@ class SumanMahapatra {
 
 <div align="center">
 
-<a href="https://www.instagram.com/not.sumxn/?hl=en">
-  <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
-</a>
-<a href="https://www.linkedin.com/in/suman-mahapatra-132656393/">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-</a>
-<a href="mailto:connectsuman10@gmail.com">
-  <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-</a>
+| 📸 Instagram | 💼 LinkedIn | 📧 Email |
+| :---: | :---: | :---: |
+| <a href="https://www.instagram.com/not.sumxn/?hl=en"><img src="https://skillicons.dev/icons?i=instagram" width="44" alt="Instagram" /></a><br>**@not.sumxn**<br><sub>Let's chat</sub> | <a href="https://www.linkedin.com/in/suman-mahapatra-132656393/"><img src="https://skillicons.dev/icons?i=linkedin" width="44" alt="LinkedIn" /></a><br>**Suman Mahapatra**<br><sub>Connect / Network</sub> | <a href="mailto:connectsuman10@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" width="44" alt="Email" /></a><br>**connectsuman10@gmail.com**<br><sub>Drop a mail</sub> |
 
-<br><br>
+<br>
 
-<img src="https://komarev.com/ghpvc/?username=SumanM10&label=Profile%20Views&color=8B5CF6&style=flat" alt="Profile Views" />
+<img src="https://komarev.com/ghpvc/?username=SumanM10&label=Profile%20Views&color=8B5CF6&style=flat-square" alt="Profile Views" />
 
 </div>
 
