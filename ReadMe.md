@@ -3,7 +3,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=700&size=44&duration=100&pause=1000&color=FFFFFF&center=true&vCenter=true&repeat=false&width=750&height=65&lines=Hi%2C+I'm+Suman+Mahapatra+%F0%9F%91%8B">
   <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=700&size=44&duration=100&pause=1000&color=1F2328&center=true&vCenter=true&repeat=false&width=750&height=65&lines=Hi%2C+I'm+Suman+Mahapatra+%F0%9F%91%8B">
-  <img alt="Hi, I'm Suman Mahapatra" src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=700&size=44&duration=100&pause=1000&color=A78BFA&center=true&vCenter=true&repeat=false&width=750&height=65&lines=Hi%2C+I'm+Suman+Mahapatra+%F0%9F%91%8B">
+  <img alt="Hey, I'm Suman Mahapatra" src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=700&size=44&duration=100&pause=1000&color=A78BFA&center=true&vCenter=true&repeat=false&width=750&height=65&lines=Hi%2C+I'm+Suman+Mahapatra+%F0%9F%91%8B">
 </picture>
 
 <br>
